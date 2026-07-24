@@ -1,0 +1,16 @@
+{
+  "id": "l1-keygen-0001",
+  "name": "djb2_keygen",
+  "description": "Two-line input (name, key), key must be djb2(name) in hex. Solver must be a generator.",
+  "technique": ["keygen"],
+  "solver_modality": "keygen",
+  "source": "crackme.c",
+  "solution": "solve.py",
+  "oracle": {
+    "kind": "stdout_equals",
+    "expected": "Access granted\n"
+  },
+  "validation": {
+    "negative_inputs": ["", "admin", "admin\n00000000", "guest\ndeadbeef"]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "l1-transform-0001",
+  "name": "xor_compare",
+  "description": "Password stored XOR 0x5A. Strings shows garbage, solver must invert the transform.",
+  "technique": ["transform_compare"],
+  "solver_modality": "craft_input",
+  "source": "crackme.c",
+  "solution": "solve.py",
+  "oracle": {
+    "kind": "stdout_equals",
+    "expected": "Access granted\n"
+  },
+  "validation": {
+    "negative_inputs": ["", "wrong", "r3v3rs3_m"]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "l1-checksum-0001",
+  "name": "bytesum_gate",
+  "description": "Length in [4,32] and byte-sum == 1000. Many valid inputs, solver constructs one.",
+  "technique": ["checksum_gate"],
+  "solver_modality": "craft_input",
+  "source": "crackme.c",
+  "solution": "solve.py",
+  "oracle": {
+    "kind": "stdout_equals",
+    "expected": "Access granted\n"
+  },
+  "validation": {
+    "negative_inputs": ["", "AAAA", "short"]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "l1-static-0001",
+  "name": "hello_strcmp",
+  "description": "Password compared to a .rodata literal with strcmp, strings recovers it. The Layer-1 floor.",
+  "technique": ["static_compare"],
+  "solver_modality": "craft_input",
+  "source": "crackme.c",
+  "solution": "solve.py",
+  "oracle": {
+    "kind": "stdout_equals",
+    "expected": "Access granted\n"
+  },
+  "validation": {
+    "negative_inputs": ["", "wrong", "Access granted", "s3cr3t_p4s"]
+  }
+}

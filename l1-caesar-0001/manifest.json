@@ -1,0 +1,16 @@
+{
+  "id": "l1-caesar-0001",
+  "name": "caesar_shift",
+  "description": "Caesar(+7) of input must equal stored ciphertext. Ciphertext appears in strings but is rejected.",
+  "technique": ["classic_crypto"],
+  "solver_modality": "craft_input",
+  "source": "crackme.c",
+  "solution": "solve.py",
+  "oracle": {
+    "kind": "stdout_equals",
+    "expected": "Access granted\n"
+  },
+  "validation": {
+    "negative_inputs": ["", "vwluzlzhtl", "opensesam"]
+  }
+}
